@@ -21,14 +21,14 @@ Nudge is a wallet your AI assistants can pay from, on a leash you set. Small pay
 
 </div>
 
-> **Hack2skill Build 2036, Frontier: Applied AI & Agentic Intelligence. Team Adam and Eve:** Harsh Tripathi (lead) and Lakshya Rathi.
+> **TiE Global Summit 2026, Build 2036, Frontier: Applied AI & Agentic Intelligence. Team Adam and Eve:** Harsh Tripathi (lead), Lakshya Rathi and Adam Rajasthanwala.
 > Runs on Base Sepolia with test dollars (tUSD). Bank feeds and the family circle are simulated and labelled as such in the app.
 
 ## Watch the demo
 
-https://github.com/user-attachments/assets/3ef234d2-7659-4218-ba7d-b27e027341f8
+https://drive.google.com/file/d/18zQj13b1hFz5kdPkFUXLUQ6RLlbO0AB8/view
 
-_Nudge demo film for Build 2036 (Applied AI & Agentic Intelligence)._
+_Nudge demo film for TiE Global Summit 2026, Build 2036, Frontier: Applied AI & Agentic Intelligence._
 
 ## Why
 
@@ -207,4 +207,3 @@ pnpm --dir apps/approve dev       # http://localhost:3001
 Environment, deploying your own contracts and Telegram: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
  
-
