@@ -21,14 +21,14 @@ Nudge is a wallet your AI assistants can pay from, on a leash you set. Small pay
 
 </div>
 
-> **FinTechathon 2026, International AI Track, Topic F (Agent Wallet). Team Rocket:** Harsh Tripathi (lead) and Lakshya Rathi.
+> **Hack2skill Build 2036, Frontier: Applied AI & Agentic Intelligence. Team Adam and Eve:** Harsh Tripathi (lead) and Lakshya Rathi.
 > Runs on Base Sepolia with test dollars (tUSD). Bank feeds and the family circle are simulated and labelled as such in the app.
 
 ## Watch the demo
 
 https://github.com/user-attachments/assets/3ef234d2-7659-4218-ba7d-b27e027341f8
 
-_The FinTechathon 2026 submission film, International AI Track, Topic F — Team Rocket (Harsh Tripathi and Lakshya Rathi). 4:53._
+_Nudge demo film for Build 2036 (Applied AI & Agentic Intelligence)._
 
 ## Why
 
